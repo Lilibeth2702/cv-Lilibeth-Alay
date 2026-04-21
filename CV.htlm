@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LILIBETH MICHELLE ALAY ACOSTA</title>
+    <link rel="icon" type="image/png" href="favicon.ico">
+
+</head>
+
+<body> 
+    <img src="foto personal.jpeg" alt="foto personal" style="width:120px;">
+     <h1>Lilibeth Michelle Alay Acosta</h1>
+
+    <p><strong>Hoja de vida</strong></p>
+
+    <hr>
+  <h2>Datos personales</h2>
+    <ul>
+        <li>Nombre: Lilibeth Michelle Alay Acosta</li>
+        <li>Edad: 24 </li>
+        <li>Ciudad: Guayaquil</li>
+        <li>Email: lilibeth.alaya@ug.edu.ec</li>
+        <li>Teléfono: 0990104810</li>
+    </ul>
+    <h2>Perfil profesional</h2>
+    <p>
+        Soy una persona responsable, puntual , creatividad, ganas de aprender mas y tener mas experiencia
+    </p>
+    <h2>Formación académica</h2>
+    <ul>
+        <li>UNIDAD EDUCATIVA PADRE SOMASCO "EL CENACULO"</li>
+        <li>UNIVERSIDAD DE Guayaquil</li>
+        <li>TECNOLOGA EN ADMINISTRACION DE EMPRESA</li>
+    </ul>
+    <h2>Experiencia laboral</h2>
+    <ul>
+        <li>Actualmente Asistente Administrativa</li>
+    </ul>
+    <h2>Habilidades</h2>
+    <ul>
+        <li>Responsabilidad</li>
+        <li>Trabajo en equipo</li>
+        <li>Aprendizaje rápido</li>
+        <li>Comunicación</li>
+     </ul>
+     <img src="universidad-de-guayaquil-1.png" alt="universidad" style="width:100px;">
+
+</body>
+
+</html>
